@@ -1,5 +1,6 @@
 from crewai_tools.rag.chunkers.base_chunker import BaseChunker
 from crewai_tools.rag.chunkers.default_chunker import DefaultChunker
+from crewai_tools.rag.chunkers.hierarchical_chunker import HierarchicalChunker
 from crewai_tools.rag.chunkers.structured_chunker import (
     CsvChunker,
     JsonChunker,
@@ -13,6 +14,7 @@ __all__ = [
     "CsvChunker",
     "DefaultChunker",
     "DocxChunker",
+    "HierarchicalChunker",
     "JsonChunker",
     "MdxChunker",
     "TextChunker",
